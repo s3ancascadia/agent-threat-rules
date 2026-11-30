@@ -1,9 +1,16 @@
 {
   "$comment": "AUTO by scripts/verify-adopters.mjs — every ADOPTERS.md evidence link re-checked against GitHub. Do not edit by hand.",
-  "verified_at": "2026-11-23",
+  "verified_at": "2026-11-30",
   "total": 36,
-  "ok": 31,
+  "ok": 30,
   "drift": [
+    {
+      "name": "AG2 (AutoGen)",
+      "declared": "shipped",
+      "observed": "http-503",
+      "content": null,
+      "evidence": "https://github.com/ag2ai/ag2classic/blob/main/autogen/agentchat/contrib/capabilities/atr_guardrail.py"
+    },
     {
       "name": "Microsoft Agent Framework",
       "declared": "shipped",
@@ -147,9 +154,9 @@
       "evidence": "https://github.com/ag2ai/ag2classic/blob/main/autogen/agentchat/contrib/capabilities/atr_guardrail.py",
       "declared": "shipped",
       "kind": "link",
-      "observed": "reachable",
+      "observed": "http-503",
       "content": null,
-      "ok": true
+      "ok": false
     },
     {
       "name": "BerriAI LiteLLM",
