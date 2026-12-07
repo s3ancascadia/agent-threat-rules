@@ -1,23 +1,9 @@
 {
   "$comment": "AUTO by scripts/verify-adopters.mjs — every ADOPTERS.md evidence link re-checked against GitHub. Do not edit by hand.",
-  "verified_at": "2026-11-30",
+  "verified_at": "2026-12-07",
   "total": 36,
-  "ok": 30,
+  "ok": 32,
   "drift": [
-    {
-      "name": "AG2 (AutoGen)",
-      "declared": "shipped",
-      "observed": "http-503",
-      "content": null,
-      "evidence": "https://github.com/ag2ai/ag2classic/blob/main/autogen/agentchat/contrib/capabilities/atr_guardrail.py"
-    },
-    {
-      "name": "Microsoft Agent Framework",
-      "declared": "shipped",
-      "observed": "api-404",
-      "content": null,
-      "evidence": "https://github.com/microsoft/agent-framework/pull/6528"
-    },
     {
       "name": "Cisco a2a-scanner",
       "declared": "in-review",
@@ -154,9 +140,9 @@
       "evidence": "https://github.com/ag2ai/ag2classic/blob/main/autogen/agentchat/contrib/capabilities/atr_guardrail.py",
       "declared": "shipped",
       "kind": "link",
-      "observed": "http-503",
+      "observed": "reachable",
       "content": null,
-      "ok": false
+      "ok": true
     },
     {
       "name": "BerriAI LiteLLM",
@@ -204,9 +190,9 @@
       "evidence": "https://github.com/microsoft/agent-framework/pull/6528",
       "declared": "shipped",
       "kind": "pr",
-      "observed": "api-404",
+      "observed": "merged",
       "content": null,
-      "ok": false
+      "ok": true
     },
     {
       "name": "Cisco AI BOM",
